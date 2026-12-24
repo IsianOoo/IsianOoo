@@ -1,16 +1,16 @@
 # Hi, I'm Krystian 👋
 
-I work in electronics and I'm moving into **cybersecurity, IoT and AI automation**. What interests me most is where they meet: devices that are hard to break into, and AI that takes over repetitive work.
+I'm an **IoT developer** with over five years of experience in electronics and a focus on **device security**. I'm also into **AI engineering**: agents and automation that take over repetitive work.
 
 I hold an engineering degree and am now doing a master's in Applied Computer Science at WSEI in Kraków, specialising in enterprise cybersecurity.
 
-**[See my portfolio](https://isianooo.github.io)**, where you can try to trigger the alerts from my SSH honeypot.
+**[See my portfolio](https://isianooo.github.io)**
 
 ## What I'm working on
 
 - **Security:** blue team work in Python. I have an SSH honeypot with an analyzer that detects brute force, credential spraying and distributed scans.
 - **AI agents:** I'm making a mobile game, Pocket Heist, by directing a team of Claude Code agents with separate roles for planning, tests, code, review and security.
-- **IoT:** learning ESP32 firmware with PlatformIO and the Arduino framework.
+- **IoT:** ESP32 firmware with PlatformIO and the Arduino framework.
 - **Networking:** CCNP Enterprise coursework.
 
 ## Selected projects
