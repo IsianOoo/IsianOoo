@@ -18,12 +18,11 @@ I hold an engineering degree and am now doing a master's in Applied Computer Sci
 | Project | What it is | Built with |
 |---|---|---|
 | [Machine learning labs](https://github.com/IsianOoo/Zadania-AI-studia) | From a perceptron written by hand to CNN, LSTM and GAN models | Python, NumPy, Keras |
-| [HrNew](https://github.com/IsianOoo/HrNew) | Leave management app split into independent layers | C#, ASP.NET Core, EF Core |
 | [forumPhoto](https://github.com/IsianOoo/forumPhoto) | Photography community with galleries, competitions and courses, built by two people | React, Express, MongoDB |
 
 ## Toolbox
 
-**Used in projects:** C#, JavaScript, TypeScript, React, Node.js, Keras, Claude Code, Git
+**Used in projects:** JavaScript, TypeScript, React, Node.js, Keras, Claude Code, Git
 
 **From work:** electronics testing, LED drivers, electrical schematics
 
